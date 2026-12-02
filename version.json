@@ -1,5 +1,5 @@
 {
-  "version": "2.22.0.25",
-  "url": "https://github.com/sdj365/wenhan-update/releases/download/v2.22.0.25/wenhan_v2.22.0.25_setup.exe",
-  "note": "v2.22.0.25：\n修复 bug"
+  "version": "2.22.0.26",
+  "url": "https://github.com/sdj365/wenhan-update/releases/download/v2.22.0.25/wenhan_v2.22.0.26_setup.exe",
+  "note": "v2.22.0.26：\n更新右键菜单- 手工填值…：给选中的批注手工填一个值（例如某个取数表里没有的数据），仅本次会话有效- 清除手工值：把刚才手工填的值去掉，恢复成原先从表格取到的值- Goto 取数地址：跳到 WPS 表格里该批注绑定的单元格并滚动到可见区- Goto 批注位置：跳到 WPS 文字里该批注所锚定的正文位置"
 }
